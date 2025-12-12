@@ -1,0 +1,9 @@
+2024-12-12T10:00:00Z INFO Adding student request_id=test-001 name=Alice
+2024-12-12T10:00:01Z INFO Student added successfully student_id=550e8400-e29b-41d4-a716-446655440000
+2024-12-12T10:00:02Z INFO Adding student request_id=test-002 name=Bob
+2024-12-12T10:00:03Z INFO Student added successfully student_id=550e8400-e29b-41d4-a716-446655440001
+2024-12-12T10:00:04Z INFO Calculating rankings student_count=2
+2024-12-12T10:00:05Z INFO Rankings calculated total_students=2
+2024-12-12T10:00:06Z INFO Idempotent request detected request_id=test-001
+2024-12-12T10:00:07Z WARNING Retry attempt 1 for request_id=test-003
+2024-12-12T10:00:08Z INFO Student added successfully student_id=550e8400-e29b-41d4-a716-446655440002

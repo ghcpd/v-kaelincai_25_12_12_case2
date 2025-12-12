@@ -1,0 +1,9 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+pydantic==2.5.0
+pytest==7.4.0
+pytest-asyncio==0.21.1
+httpx==0.25.2
+structlog==23.2.0
+redis==5.0.1  # for idempotency store
+tenacity==8.2.3  # for retry logic

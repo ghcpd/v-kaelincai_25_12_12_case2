@@ -1,0 +1,60 @@
+{
+  "rankings": [
+    {
+      "id": "generated-uuid-1",
+      "name": "Alice",
+      "score": 95.0,
+      "rank": 1,
+      "status": "active",
+      "created_at": "2024-12-12T10:00:00Z",
+      "updated_at": "2024-12-12T10:00:00Z"
+    },
+    {
+      "id": "generated-uuid-2",
+      "name": "Bob",
+      "score": 95.0,
+      "rank": 1,
+      "status": "active",
+      "created_at": "2024-12-12T10:00:00Z",
+      "updated_at": "2024-12-12T10:00:00Z"
+    },
+    {
+      "id": "generated-uuid-3",
+      "name": "Charlie",
+      "score": 90.0,
+      "rank": 3,
+      "status": "active",
+      "created_at": "2024-12-12T10:00:00Z",
+      "updated_at": "2024-12-12T10:00:00Z"
+    },
+    {
+      "id": "generated-uuid-4",
+      "name": "Diana",
+      "score": 85.0,
+      "rank": 4,
+      "status": "active",
+      "created_at": "2024-12-12T10:00:00Z",
+      "updated_at": "2024-12-12T10:00:00Z"
+    },
+    {
+      "id": "generated-uuid-5",
+      "name": "Eve",
+      "score": 85.0,
+      "rank": 4,
+      "status": "active",
+      "created_at": "2024-12-12T10:00:00Z",
+      "updated_at": "2024-12-12T10:00:00Z"
+    },
+    {
+      "id": "generated-uuid-6",
+      "name": "Frank",
+      "score": 80.0,
+      "rank": 6,
+      "status": "active",
+      "created_at": "2024-12-12T10:00:00Z",
+      "updated_at": "2024-12-12T10:00:00Z"
+    }
+  ],
+  "total_students": 6,
+  "calculated_at": "2024-12-12T10:00:00Z"
+}

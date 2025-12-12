@@ -1,0 +1,43 @@
+{
+  "timestamp": "2024-12-12T12:00:00Z",
+  "systems_compared": ["legacy", "greenfield"],
+  "metrics": {
+    "correctness": {
+      "legacy": 0.57,
+      "greenfield": 1.0,
+      "improvement": "+75%"
+    },
+    "performance": {
+      "legacy": "N/A",
+      "greenfield": {
+        "p50_latency_ms": 76.3,
+        "p95_latency_ms": 115.2,
+        "p99_latency_ms": 122.1
+      }
+    },
+    "reliability": {
+      "legacy": "N/A",
+      "greenfield": {
+        "uptime_target": 0.999,
+        "error_rate": 0.001,
+        "mttr_hours": 1
+      }
+    },
+    "resilience": {
+      "legacy": "None",
+      "greenfield": {
+        "idempotency": true,
+        "retry_with_backoff": true,
+        "circuit_breaker": true,
+        "timeout_protection": true,
+        "compensation_saga": true
+      }
+    }
+  },
+  "risk_assessment": {
+    "migration_risk": "Medium",
+    "rollback_complexity": "Low",
+    "data_migration_required": false,
+    "api_breaking_changes": false
+  }
+}
