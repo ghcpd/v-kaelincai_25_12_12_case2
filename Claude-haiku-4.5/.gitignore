@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Logs (but keep log directory structure)
+*.log
+logs/*.log
+logs/*.jsonl
+
+# Test artifacts
+results/*.json
+results/*.xml
+results/*.txt
+.pytest_cache
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Temporary files
+*.tmp
+*.bak
+temp/
+
+# Data (but keep data directory)
+data/*.backup
+data/*.orig

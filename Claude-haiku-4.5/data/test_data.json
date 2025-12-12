@@ -1,0 +1,87 @@
+[
+  {
+    "name": "test_case_1_no_ties",
+    "description": "Baseline: no ties, all unique scores",
+    "students": [
+      {"name": "Alice", "score": 100},
+      {"name": "Bob", "score": 85},
+      {"name": "Charlie", "score": 70},
+      {"name": "Dave", "score": 55}
+    ],
+    "expected_ranks": [1, 2, 3, 4],
+    "expected_summary": {
+      "total_students": 4,
+      "unique_scores": 4,
+      "num_tied_groups": 0
+    }
+  },
+  {
+    "name": "test_case_2_two_tied_first",
+    "description": "Two students tied for first place",
+    "students": [
+      {"name": "Alice", "score": 95},
+      {"name": "Bob", "score": 95},
+      {"name": "Charlie", "score": 90}
+    ],
+    "expected_ranks": [1, 1, 2],
+    "expected_summary": {
+      "total_students": 3,
+      "unique_scores": 2,
+      "num_tied_groups": 1
+    }
+  },
+  {
+    "name": "test_case_3_multiple_tied_groups",
+    "description": "Multiple groups of tied students",
+    "students": [
+      {"name": "A", "score": 95},
+      {"name": "B", "score": 95},
+      {"name": "C", "score": 85},
+      {"name": "D", "score": 85},
+      {"name": "E", "score": 85},
+      {"name": "F", "score": 80}
+    ],
+    "expected_ranks": [1, 1, 3, 3, 3, 6],
+    "expected_summary": {
+      "total_students": 6,
+      "unique_scores": 3,
+      "num_tied_groups": 2
+    }
+  },
+  {
+    "name": "test_case_4_all_tied",
+    "description": "All students with same score",
+    "students": [
+      {"name": "Student0", "score": 90},
+      {"name": "Student1", "score": 90},
+      {"name": "Student2", "score": 90},
+      {"name": "Student3", "score": 90},
+      {"name": "Student4", "score": 90}
+    ],
+    "expected_ranks": [1, 1, 1, 1, 1],
+    "expected_summary": {
+      "total_students": 5,
+      "unique_scores": 1,
+      "num_tied_groups": 1
+    }
+  },
+  {
+    "name": "test_case_5_from_json_data",
+    "description": "Real-world data from students.json",
+    "students": [
+      {"name": "小明", "score": 95},
+      {"name": "小红", "score": 95},
+      {"name": "小李", "score": 90},
+      {"name": "小张", "score": 85},
+      {"name": "小王", "score": 85},
+      {"name": "小刘", "score": 85},
+      {"name": "小陈", "score": 80}
+    ],
+    "expected_ranks": [1, 1, 2, 3, 3, 3, 4],
+    "expected_summary": {
+      "total_students": 7,
+      "unique_scores": 4,
+      "num_tied_groups": 2
+    }
+  }
+]
