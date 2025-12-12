@@ -1,0 +1,53 @@
+{
+  "cases": [
+    {
+      "id": "simple_no_ties",
+      "students": [
+        {"name": "Alice", "score": 90},
+        {"name": "Bob", "score": 80},
+        {"name": "Charlie", "score": 70}
+      ]
+    },
+    {
+      "id": "two_tied_first",
+      "students": [
+        {"name": "Alice", "score": 95},
+        {"name": "Bob", "score": 95},
+        {"name": "Charlie", "score": 90}
+      ]
+    },
+    {
+      "id": "multiple_ties",
+      "students": [
+        {"name": "A", "score": 95},
+        {"name": "B", "score": 95},
+        {"name": "C", "score": 85},
+        {"name": "D", "score": 85},
+        {"name": "E", "score": 85},
+        {"name": "F", "score": 80}
+      ]
+    },
+    {
+      "id": "all_same_score",
+      "students": [
+        {"name": "S1", "score": 90},
+        {"name": "S2", "score": 90},
+        {"name": "S3", "score": 90},
+        {"name": "S4", "score": 90},
+        {"name": "S5", "score": 90}
+      ]
+    },
+    {
+      "id": "json_data_students",
+      "students": [
+        {"name": "小明", "score": 95},
+        {"name": "小红", "score": 95},
+        {"name": "小李", "score": 90},
+        {"name": "小张", "score": 85},
+        {"name": "小王", "score": 85},
+        {"name": "小刘", "score": 85},
+        {"name": "小陈", "score": 80}
+      ]
+    }
+  ]
+}

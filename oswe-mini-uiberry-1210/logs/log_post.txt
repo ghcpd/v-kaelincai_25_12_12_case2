@@ -1,0 +1,150 @@
+{"ts":"2025-12-12T00:00:00","level":"INFO","msg":"request_received","meta":{"request_id":"demo-0001","idempotency_key":"demo-1","count_students":3}}
+{"ts":"2025-12-12T00:00:00","level":"INFO","msg":"outbox_queued","meta":{"request_id":"demo-0001","event_id":"evt-0001"}}
+{"ts":"2025-12-12T00:00:00","level":"INFO","msg":"outbox_delivered","meta":{"event_id":"evt-0001","attempts":1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "92f4d432-eba8-4895-bc36-b79eb1552259", "idempotency_key": null, "count_students": 3}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "92f4d432-eba8-4895-bc36-b79eb1552259", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "c77e9dd1-2e0d-4368-85b7-05e3685156af", "idempotency_key": null, "count_students": 3}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "c77e9dd1-2e0d-4368-85b7-05e3685156af", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "a71387fe-4868-44c2-9743-d452eedd3bc1", "idempotency_key": null, "count_students": 6}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "a71387fe-4868-44c2-9743-d452eedd3bc1", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "77e48190-a28b-48aa-a422-6e00193fcbd8", "idempotency_key": null, "count_students": 5}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "77e48190-a28b-48aa-a422-6e00193fcbd8", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "40340d0f-fd12-4078-9d76-0d6a818fa7b9", "idempotency_key": null, "count_students": 7}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "40340d0f-fd12-4078-9d76-0d6a818fa7b9", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "c2a375eb-80dc-4d84-914f-0d348187754e", "idempotency_key": "idem-123", "count_students": 3}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "c2a375eb-80dc-4d84-914f-0d348187754e", "event_id": "fc7e26d7-876e-4f3b-98da-c6664800058d"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "fc7e26d7-876e-4f3b-98da-c6664800058d"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_delivered", "meta": {"event_id": "fc7e26d7-876e-4f3b-98da-c6664800058d", "attempts": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "c2a375eb-80dc-4d84-914f-0d348187754e", "idempotency_key": "idem-123", "outbox_event_id": "fc7e26d7-876e-4f3b-98da-c6664800058d"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "8eef3fb6-8862-471c-8f4a-8f5517c48785", "idempotency_key": "idem-123", "count_students": 3}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "idempotency_hit", "meta": {"request_id": "8eef3fb6-8862-471c-8f4a-8f5517c48785", "idempotency_key": "idem-123"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "bb78c886-2f0a-4f79-a76e-ce1c78f5ca03", "idempotency_key": null, "count_students": 2}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "bb78c886-2f0a-4f79-a76e-ce1c78f5ca03", "event_id": "f78598e8-48e3-45a5-b7b3-89a182c0763c"}}
+{"ts": "2025-12-12T06:07:24", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "f78598e8-48e3-45a5-b7b3-89a182c0763c", "attempt": 1, "error": "transient_failure_1"}}
+{"ts": "2025-12-12T06:07:24", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "f78598e8-48e3-45a5-b7b3-89a182c0763c", "attempt": 2, "error": "transient_failure_2"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "f78598e8-48e3-45a5-b7b3-89a182c0763c"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_delivered", "meta": {"event_id": "f78598e8-48e3-45a5-b7b3-89a182c0763c", "attempts": 3}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "bb78c886-2f0a-4f79-a76e-ce1c78f5ca03", "idempotency_key": null, "outbox_event_id": "f78598e8-48e3-45a5-b7b3-89a182c0763c"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "eb0d3911-4f2d-4e36-8b57-f94997c6b53d", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "eb0d3911-4f2d-4e36-8b57-f94997c6b53d", "event_id": "769dd512-920b-4430-b628-52184aaceea0"}}
+{"ts": "2025-12-12T06:07:24", "level": "WARN", "msg": "circuit_opened", "meta": {"failure_count": 1, "open_until": 1765519646.2081876}}
+{"ts": "2025-12-12T06:07:24", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "769dd512-920b-4430-b628-52184aaceea0", "attempt": 1, "error": "timeout"}}
+{"ts": "2025-12-12T06:07:24", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "769dd512-920b-4430-b628-52184aaceea0", "attempts": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "eb0d3911-4f2d-4e36-8b57-f94997c6b53d", "idempotency_key": null, "outbox_event_id": "769dd512-920b-4430-b628-52184aaceea0"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "e1abb4c8-9c4c-4d30-b575-5463e755fcbb", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "e1abb4c8-9c4c-4d30-b575-5463e755fcbb", "event_id": "c0769337-33e5-46d1-8068-64ac9fe3ff8b"}}
+{"ts": "2025-12-12T06:07:24", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "c0769337-33e5-46d1-8068-64ac9fe3ff8b", "attempt": 1, "error": "circuit_open"}}
+{"ts": "2025-12-12T06:07:24", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "c0769337-33e5-46d1-8068-64ac9fe3ff8b", "attempts": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "e1abb4c8-9c4c-4d30-b575-5463e755fcbb", "idempotency_key": null, "outbox_event_id": "c0769337-33e5-46d1-8068-64ac9fe3ff8b"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "75f1ddbc-b6ae-41b2-9aa1-214e63b3d4b2", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "75f1ddbc-b6ae-41b2-9aa1-214e63b3d4b2", "event_id": "040bca5e-d510-4f38-8ac6-d3247ede301a"}}
+{"ts": "2025-12-12T06:07:24", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "040bca5e-d510-4f38-8ac6-d3247ede301a", "attempt": 1, "error": "down"}}
+{"ts": "2025-12-12T06:07:24", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "040bca5e-d510-4f38-8ac6-d3247ede301a", "attempts": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "75f1ddbc-b6ae-41b2-9aa1-214e63b3d4b2", "idempotency_key": null, "outbox_event_id": "040bca5e-d510-4f38-8ac6-d3247ede301a"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_received", "meta": {"request_id": "9a176aae-7f0c-463f-8d7b-ffb0057d611d", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "9a176aae-7f0c-463f-8d7b-ffb0057d611d", "event_id": "1c076b75-406f-4032-9bd6-382e19ae7b56"}}
+{"ts": "2025-12-12T06:07:24", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "1c076b75-406f-4032-9bd6-382e19ae7b56", "attempt": 1, "error": "down"}}
+{"ts": "2025-12-12T06:07:24", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "1c076b75-406f-4032-9bd6-382e19ae7b56", "attempts": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "9a176aae-7f0c-463f-8d7b-ffb0057d611d", "idempotency_key": null, "outbox_event_id": "1c076b75-406f-4032-9bd6-382e19ae7b56"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "040bca5e-d510-4f38-8ac6-d3247ede301a"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_delivered_flush", "meta": {"event_id": "040bca5e-d510-4f38-8ac6-d3247ede301a", "attempts": 1}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "1c076b75-406f-4032-9bd6-382e19ae7b56"}}
+{"ts": "2025-12-12T06:07:24", "level": "INFO", "msg": "outbox_delivered_flush", "meta": {"event_id": "1c076b75-406f-4032-9bd6-382e19ae7b56", "attempts": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "d11e3e36-d751-4502-a1c0-2f726b16c637", "idempotency_key": null, "count_students": 3}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "d11e3e36-d751-4502-a1c0-2f726b16c637", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "cad8fffa-669d-4773-9836-a148cceb6650", "idempotency_key": null, "count_students": 3}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "cad8fffa-669d-4773-9836-a148cceb6650", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "9f4d0350-b333-4953-8ed9-02cfb4d1b394", "idempotency_key": null, "count_students": 6}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "9f4d0350-b333-4953-8ed9-02cfb4d1b394", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "fde87965-0416-46a9-97ad-ae34fef6c2fa", "idempotency_key": null, "count_students": 5}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "fde87965-0416-46a9-97ad-ae34fef6c2fa", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "09613c31-5415-40d7-8788-c182a1e151bd", "idempotency_key": null, "count_students": 7}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "09613c31-5415-40d7-8788-c182a1e151bd", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "69b033a7-7b6b-47c1-a603-26867df90bd9", "idempotency_key": "idem-123", "count_students": 3}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "69b033a7-7b6b-47c1-a603-26867df90bd9", "event_id": "70739cff-92e6-4bda-a669-da6123b42533"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "70739cff-92e6-4bda-a669-da6123b42533"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_delivered", "meta": {"event_id": "70739cff-92e6-4bda-a669-da6123b42533", "attempts": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "69b033a7-7b6b-47c1-a603-26867df90bd9", "idempotency_key": "idem-123", "outbox_event_id": "70739cff-92e6-4bda-a669-da6123b42533"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "5460c226-7134-44a8-8fb4-9452cfd847b7", "idempotency_key": "idem-123", "count_students": 3}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "idempotency_hit", "meta": {"request_id": "5460c226-7134-44a8-8fb4-9452cfd847b7", "idempotency_key": "idem-123"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "9726eff8-d1f8-4425-8220-c10594076b90", "idempotency_key": null, "count_students": 2}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "9726eff8-d1f8-4425-8220-c10594076b90", "event_id": "d2ee39ce-b6b6-4954-a08c-3c04e511f48b"}}
+{"ts": "2025-12-12T06:08:53", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "d2ee39ce-b6b6-4954-a08c-3c04e511f48b", "attempt": 1, "error": "transient_failure_1"}}
+{"ts": "2025-12-12T06:08:53", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "d2ee39ce-b6b6-4954-a08c-3c04e511f48b", "attempt": 2, "error": "transient_failure_2"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "d2ee39ce-b6b6-4954-a08c-3c04e511f48b"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_delivered", "meta": {"event_id": "d2ee39ce-b6b6-4954-a08c-3c04e511f48b", "attempts": 3}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "9726eff8-d1f8-4425-8220-c10594076b90", "idempotency_key": null, "outbox_event_id": "d2ee39ce-b6b6-4954-a08c-3c04e511f48b"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "351efc41-369f-4df6-9a21-d97e134a3d6a", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "351efc41-369f-4df6-9a21-d97e134a3d6a", "event_id": "84add381-5c89-446c-a122-b88210406550"}}
+{"ts": "2025-12-12T06:08:53", "level": "WARN", "msg": "circuit_opened", "meta": {"failure_count": 1, "open_until": 1765519735.4361863}}
+{"ts": "2025-12-12T06:08:53", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "84add381-5c89-446c-a122-b88210406550", "attempt": 1, "error": "timeout"}}
+{"ts": "2025-12-12T06:08:53", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "84add381-5c89-446c-a122-b88210406550", "attempts": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "351efc41-369f-4df6-9a21-d97e134a3d6a", "idempotency_key": null, "outbox_event_id": "84add381-5c89-446c-a122-b88210406550"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "a274dedf-111c-4206-a762-178c44c1e21c", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "a274dedf-111c-4206-a762-178c44c1e21c", "event_id": "1948eeed-417f-45aa-ae89-cb6d82969a37"}}
+{"ts": "2025-12-12T06:08:53", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "1948eeed-417f-45aa-ae89-cb6d82969a37", "attempt": 1, "error": "circuit_open"}}
+{"ts": "2025-12-12T06:08:53", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "1948eeed-417f-45aa-ae89-cb6d82969a37", "attempts": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "a274dedf-111c-4206-a762-178c44c1e21c", "idempotency_key": null, "outbox_event_id": "1948eeed-417f-45aa-ae89-cb6d82969a37"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "3c27fea9-bd25-412d-848d-42e63e6c433f", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "3c27fea9-bd25-412d-848d-42e63e6c433f", "event_id": "19d8820a-2f5a-4d98-a526-a2042e8e2a4a"}}
+{"ts": "2025-12-12T06:08:53", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "19d8820a-2f5a-4d98-a526-a2042e8e2a4a", "attempt": 1, "error": "down"}}
+{"ts": "2025-12-12T06:08:53", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "19d8820a-2f5a-4d98-a526-a2042e8e2a4a", "attempts": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "3c27fea9-bd25-412d-848d-42e63e6c433f", "idempotency_key": null, "outbox_event_id": "19d8820a-2f5a-4d98-a526-a2042e8e2a4a"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_received", "meta": {"request_id": "24830681-c595-40a6-96ee-38900831c244", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "24830681-c595-40a6-96ee-38900831c244", "event_id": "524494b0-466a-438f-a347-f2720fd8f2c8"}}
+{"ts": "2025-12-12T06:08:53", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "524494b0-466a-438f-a347-f2720fd8f2c8", "attempt": 1, "error": "down"}}
+{"ts": "2025-12-12T06:08:53", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "524494b0-466a-438f-a347-f2720fd8f2c8", "attempts": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "24830681-c595-40a6-96ee-38900831c244", "idempotency_key": null, "outbox_event_id": "524494b0-466a-438f-a347-f2720fd8f2c8"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "19d8820a-2f5a-4d98-a526-a2042e8e2a4a"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_delivered_flush", "meta": {"event_id": "19d8820a-2f5a-4d98-a526-a2042e8e2a4a", "attempts": 1}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "524494b0-466a-438f-a347-f2720fd8f2c8"}}
+{"ts": "2025-12-12T06:08:53", "level": "INFO", "msg": "outbox_delivered_flush", "meta": {"event_id": "524494b0-466a-438f-a347-f2720fd8f2c8", "attempts": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "d3957ba1-d7b6-4229-bf7a-0b64ba07179b", "idempotency_key": null, "count_students": 3}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "d3957ba1-d7b6-4229-bf7a-0b64ba07179b", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "af72d2cf-51de-4b4b-ad05-cc05dbc5cd2f", "idempotency_key": null, "count_students": 3}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "af72d2cf-51de-4b4b-ad05-cc05dbc5cd2f", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "0eb00be7-8791-4c72-9730-7320276f0d32", "idempotency_key": null, "count_students": 6}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "0eb00be7-8791-4c72-9730-7320276f0d32", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "a0a2213e-e16b-42e0-9a72-d4e868f0f647", "idempotency_key": null, "count_students": 5}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "a0a2213e-e16b-42e0-9a72-d4e868f0f647", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "dea8ccc4-7ce2-445d-a952-7964dd0b7335", "idempotency_key": null, "count_students": 7}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "dea8ccc4-7ce2-445d-a952-7964dd0b7335", "idempotency_key": null, "outbox_event_id": null}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "5d7e468e-5e61-4aa4-a286-85e8cd4d5fc1", "idempotency_key": "idem-123", "count_students": 3}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "5d7e468e-5e61-4aa4-a286-85e8cd4d5fc1", "event_id": "f6e44948-06fb-4c39-93dd-49452e04ad1a"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "f6e44948-06fb-4c39-93dd-49452e04ad1a"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_delivered", "meta": {"event_id": "f6e44948-06fb-4c39-93dd-49452e04ad1a", "attempts": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "5d7e468e-5e61-4aa4-a286-85e8cd4d5fc1", "idempotency_key": "idem-123", "outbox_event_id": "f6e44948-06fb-4c39-93dd-49452e04ad1a"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "7e5560a8-5a72-4407-8bed-5cf9bea89aaa", "idempotency_key": "idem-123", "count_students": 3}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "idempotency_hit", "meta": {"request_id": "7e5560a8-5a72-4407-8bed-5cf9bea89aaa", "idempotency_key": "idem-123"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "5c08edc4-c075-4409-aa12-300a7c45b83d", "idempotency_key": null, "count_students": 2}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "5c08edc4-c075-4409-aa12-300a7c45b83d", "event_id": "215f887a-4fa2-4e63-89b5-233e5cd5423b"}}
+{"ts": "2025-12-12T06:09:45", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "215f887a-4fa2-4e63-89b5-233e5cd5423b", "attempt": 1, "error": "transient_failure_1"}}
+{"ts": "2025-12-12T06:09:45", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "215f887a-4fa2-4e63-89b5-233e5cd5423b", "attempt": 2, "error": "transient_failure_2"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "215f887a-4fa2-4e63-89b5-233e5cd5423b"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_delivered", "meta": {"event_id": "215f887a-4fa2-4e63-89b5-233e5cd5423b", "attempts": 3}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "5c08edc4-c075-4409-aa12-300a7c45b83d", "idempotency_key": null, "outbox_event_id": "215f887a-4fa2-4e63-89b5-233e5cd5423b"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "8f5e5e70-cc4a-4fe4-8ad1-98fb78a02747", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "8f5e5e70-cc4a-4fe4-8ad1-98fb78a02747", "event_id": "97cbadfd-84ac-42ff-ad23-afb554e389c6"}}
+{"ts": "2025-12-12T06:09:45", "level": "WARN", "msg": "circuit_opened", "meta": {"failure_count": 1, "open_until": 1765519787.3193974}}
+{"ts": "2025-12-12T06:09:45", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "97cbadfd-84ac-42ff-ad23-afb554e389c6", "attempt": 1, "error": "timeout"}}
+{"ts": "2025-12-12T06:09:45", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "97cbadfd-84ac-42ff-ad23-afb554e389c6", "attempts": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "8f5e5e70-cc4a-4fe4-8ad1-98fb78a02747", "idempotency_key": null, "outbox_event_id": "97cbadfd-84ac-42ff-ad23-afb554e389c6"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "3ecee222-bd89-4f20-a97a-91bfe01ee340", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "3ecee222-bd89-4f20-a97a-91bfe01ee340", "event_id": "1cf1ed15-c149-4139-8cc6-076becfffdfe"}}
+{"ts": "2025-12-12T06:09:45", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "1cf1ed15-c149-4139-8cc6-076becfffdfe", "attempt": 1, "error": "circuit_open"}}
+{"ts": "2025-12-12T06:09:45", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "1cf1ed15-c149-4139-8cc6-076becfffdfe", "attempts": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "3ecee222-bd89-4f20-a97a-91bfe01ee340", "idempotency_key": null, "outbox_event_id": "1cf1ed15-c149-4139-8cc6-076becfffdfe"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "4d62f4d9-50e7-4e52-9d4e-18f00be1b86d", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "4d62f4d9-50e7-4e52-9d4e-18f00be1b86d", "event_id": "e57c4ffa-ed8b-4d3b-ac90-86b2027dbf3e"}}
+{"ts": "2025-12-12T06:09:45", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "e57c4ffa-ed8b-4d3b-ac90-86b2027dbf3e", "attempt": 1, "error": "down"}}
+{"ts": "2025-12-12T06:09:45", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "e57c4ffa-ed8b-4d3b-ac90-86b2027dbf3e", "attempts": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "4d62f4d9-50e7-4e52-9d4e-18f00be1b86d", "idempotency_key": null, "outbox_event_id": "e57c4ffa-ed8b-4d3b-ac90-86b2027dbf3e"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_received", "meta": {"request_id": "359cbf02-036a-4d0a-a47d-e77325a9a6a6", "idempotency_key": null, "count_students": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_queued", "meta": {"request_id": "359cbf02-036a-4d0a-a47d-e77325a9a6a6", "event_id": "d5fab29a-429a-40fe-b496-1f96f2df7dbe"}}
+{"ts": "2025-12-12T06:09:45", "level": "WARN", "msg": "notifier_failure", "meta": {"event_id": "d5fab29a-429a-40fe-b496-1f96f2df7dbe", "attempt": 1, "error": "down"}}
+{"ts": "2025-12-12T06:09:45", "level": "ERROR", "msg": "notifier_giveup", "meta": {"event_id": "d5fab29a-429a-40fe-b496-1f96f2df7dbe", "attempts": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "request_completed", "meta": {"request_id": "359cbf02-036a-4d0a-a47d-e77325a9a6a6", "idempotency_key": null, "outbox_event_id": "d5fab29a-429a-40fe-b496-1f96f2df7dbe"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "e57c4ffa-ed8b-4d3b-ac90-86b2027dbf3e"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_delivered_flush", "meta": {"event_id": "e57c4ffa-ed8b-4d3b-ac90-86b2027dbf3e", "attempts": 1}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_event_removed", "meta": {"event_id": "d5fab29a-429a-40fe-b496-1f96f2df7dbe"}}
+{"ts": "2025-12-12T06:09:45", "level": "INFO", "msg": "outbox_delivered_flush", "meta": {"event_id": "d5fab29a-429a-40fe-b496-1f96f2df7dbe", "attempts": 1}}
