@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Alice",
+    "score": 95,
+    "expected_rank": 1,
+    "request_id": "test-001"
+  },
+  {
+    "name": "Bob",
+    "score": 95,
+    "expected_rank": 1,
+    "request_id": "test-002"
+  },
+  {
+    "name": "Charlie",
+    "score": 90,
+    "expected_rank": 3,
+    "request_id": "test-003"
+  },
+  {
+    "name": "Diana",
+    "score": 85,
+    "expected_rank": 4,
+    "request_id": "test-004"
+  },
+  {
+    "name": "Eve",
+    "score": 85,
+    "expected_rank": 4,
+    "request_id": "test-005"
+  },
+  {
+    "name": "Frank",
+    "score": 80,
+    "expected_rank": 6,
+    "request_id": "test-006"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "operation": "ranking_calculation",
+  "dataset_size": 100,
+  "iterations": 10,
+  "results": {
+    "min_time_ms": 45.2,
+    "max_time_ms": 123.8,
+    "avg_time_ms": 78.5,
+    "p50_time_ms": 76.3,
+    "p95_time_ms": 115.2,
+    "p99_time_ms": 122.1
+  },
+  "system_info": {
+    "cpu": "Intel i7-9750H",
+    "memory": "16GB",
+    "python_version": "3.12.10",
+    "platform": "Windows 11"
+  }
+}

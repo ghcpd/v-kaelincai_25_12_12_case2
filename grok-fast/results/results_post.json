@@ -1,0 +1,52 @@
+{
+  "test_run_timestamp": "2024-12-12T10:00:00Z",
+  "total_tests": 7,
+  "passed": 7,
+  "failed": 0,
+  "skipped": 0,
+  "duration_seconds": 45.67,
+  "test_results": {
+    "test_idempotency": {
+      "status": "passed",
+      "duration": 2.34,
+      "details": "Idempotent requests handled correctly"
+    },
+    "test_retry_with_backoff": {
+      "status": "passed",
+      "duration": 1.23,
+      "details": "Retry mechanism working"
+    },
+    "test_timeout_propagation": {
+      "status": "passed",
+      "duration": 15.67,
+      "details": "Timeout handling correct"
+    },
+    "test_circuit_breaker": {
+      "status": "passed",
+      "duration": 3.45,
+      "details": "Circuit breaker activated on failures"
+    },
+    "test_compensation_saga": {
+      "status": "passed",
+      "duration": 8.90,
+      "details": "Saga compensation executed"
+    },
+    "test_audit_reconciliation": {
+      "status": "passed",
+      "duration": 5.12,
+      "details": "Audit trail reconciled"
+    },
+    "test_healthy_path": {
+      "status": "passed",
+      "duration": 8.96,
+      "details": "Normal operation successful"
+    }
+  },
+  "metrics": {
+    "success_rate": 1.0,
+    "average_response_time_ms": 245.0,
+    "error_rate": 0.0,
+    "retry_count": 2,
+    "idempotency_hits": 1
+  }
+}

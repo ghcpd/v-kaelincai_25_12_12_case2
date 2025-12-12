@@ -1,0 +1,56 @@
+{
+  "test_run_timestamp": "2024-12-12T09:00:00Z",
+  "total_tests": 7,
+  "passed": 4,
+  "failed": 3,
+  "skipped": 0,
+  "duration_seconds": 12.34,
+  "test_results": {
+    "test_simple_ranking_no_ties": {
+      "status": "passed",
+      "duration": 0.12,
+      "details": "No ties scenario works"
+    },
+    "test_two_students_tied_first_place": {
+      "status": "failed",
+      "duration": 0.15,
+      "details": "Bug: Wrong rank assignment for ties",
+      "error": "AssertionError: Rankings incorrect for tied scores"
+    },
+    "test_multiple_ties_complex": {
+      "status": "failed",
+      "duration": 0.18,
+      "details": "Bug: Multiple tie groups handled incorrectly",
+      "error": "AssertionError: Non-consecutive ranks after ties"
+    },
+    "test_all_students_same_score": {
+      "status": "failed",
+      "duration": 0.09,
+      "details": "Bug: All students should rank 1",
+      "error": "AssertionError: Ordinal ranking instead of dense"
+    },
+    "test_with_json_data": {
+      "status": "failed",
+      "duration": 0.21,
+      "details": "Bug: JSON data processing fails due to ranking logic",
+      "error": "AssertionError: Incorrect ranks in JSON scenario"
+    },
+    "test_invalid_score_negative": {
+      "status": "passed",
+      "duration": 0.08,
+      "details": "Input validation works"
+    },
+    "test_invalid_score_over_100": {
+      "status": "passed",
+      "duration": 0.11,
+      "details": "Input validation works"
+    }
+  },
+  "metrics": {
+    "success_rate": 0.57,
+    "average_response_time_ms": 45.0,
+    "error_rate": 0.43,
+    "retry_count": 0,
+    "idempotency_hits": 0
+  }
+}
