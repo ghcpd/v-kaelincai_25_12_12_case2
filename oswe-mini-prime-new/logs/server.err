@@ -1,0 +1,5 @@
+INFO:     Started server process [16172]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2025-12-12 14:40:04,997 - a07cc2fa-5569-4b33-ac50-314bef2d6674 -  - INFO - Rank computed and stored

@@ -1,0 +1,101 @@
+.FFFF..                                                                  [100%]
+================================== FAILURES ===================================
+____________ TestRankingSystem.test_two_students_tied_first_place _____________
+
+self = <tests.test_ranking.TestRankingSystem object at 0x000001E1FDACEDB0>
+
+    def test_two_students_tied_first_place(self):
+        """
+        Test two students tied for first place - will fail!
+        Alice 95, Bob 95, Charlie 90
+        Expected: Rank 1, Rank 1, Rank 2
+        Actual: Rank 1, Rank 2, Rank 3 (Wrong!)
+        """
+        self.system.add_student("Alice", 95)
+        self.system.add_student("Bob", 95)
+        self.system.add_student("Charlie", 90)
+    
+        rankings = self.system.get_rankings_dict()
+    
+        # First two should both be rank 1
+        assert rankings[0]["rank"] == 1, f"First student should be rank 1, actual is rank {rankings[0]['rank']}"
+>       assert rankings[1]["rank"] == 1, f"Second student should be rank 1 (tied), actual is rank {rankings[1]['rank']}"
+E       AssertionError: Second student should be rank 1 (tied), actual is rank 2
+E       assert 2 == 1
+
+tests\test_ranking.py:51: AssertionError
+________________ TestRankingSystem.test_multiple_ties_complex _________________
+
+self = <tests.test_ranking.TestRankingSystem object at 0x000001E1FDACF170>
+
+    def test_multiple_ties_complex(self):
+        """
+        Test complex scenario with multiple tied groups - will fail!
+        Two at 95 (Rank 1)
+        Three at 85 (Rank 3)
+        One at 80 (Rank 6)
+        """
+        self.system.add_student("A", 95)
+        self.system.add_student("B", 95)
+        self.system.add_student("C", 85)
+        self.system.add_student("D", 85)
+        self.system.add_student("E", 85)
+        self.system.add_student("F", 80)
+    
+        rankings = self.system.get_rankings_dict()
+    
+        # Check tied for rank 1
+        assert rankings[0]["rank"] == 1
+>       assert rankings[1]["rank"] == 1
+E       assert 2 == 1
+
+tests\test_ranking.py:74: AssertionError
+_______________ TestRankingSystem.test_all_students_same_score ________________
+
+self = <tests.test_ranking.TestRankingSystem object at 0x000001E1FDACF380>
+
+    def test_all_students_same_score(self):
+        """
+        Test all students with same score - will fail!
+        All should be rank 1
+        """
+        for i in range(5):
+            self.system.add_student(f"Student{i}", 90)
+    
+        rankings = self.system.get_rankings_dict()
+    
+        # \U0001f6a8 Only the first will be rank 1, others will be 2, 3, 4, 5
+        for i, rank_info in enumerate(rankings):
+>           assert rank_info["rank"] == 1, f"All students should be rank 1, student {i} is rank {rank_info['rank']}"
+E           AssertionError: All students should be rank 1, student 1 is rank 2
+E           assert 2 == 1
+
+tests\test_ranking.py:97: AssertionError
+____________________ TestRankingSystem.test_with_json_data ____________________
+
+self = <tests.test_ranking.TestRankingSystem object at 0x000001E1FDACF590>
+
+    def test_with_json_data(self):
+        """Test with JSON data file - will fail!"""
+        data_path = os.path.join(os.path.dirname(__file__), '..', 'data', 'students.json')
+    
+        with open(data_path, 'r', encoding='utf-8') as f:
+            students_data = json.load(f)
+    
+        for student in students_data:
+            self.system.add_student(student['name'], student['score'])
+    
+        rankings = self.system.get_rankings_dict()
+    
+        # Two with 95 should be rank 1
+        assert rankings[0]["rank"] == 1
+>       assert rankings[1]["rank"] == 1
+E       assert 2 == 1
+
+tests\test_ranking.py:113: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_ranking.py::TestRankingSystem::test_two_students_tied_first_place
+FAILED tests/test_ranking.py::TestRankingSystem::test_multiple_ties_complex
+FAILED tests/test_ranking.py::TestRankingSystem::test_all_students_same_score
+FAILED tests/test_ranking.py::TestRankingSystem::test_with_json_data - assert...
+4 failed, 3 passed in 0.08s
