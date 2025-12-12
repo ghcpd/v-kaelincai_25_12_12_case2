@@ -1,0 +1,7 @@
+[
+  {"name": "happy-path", "request_id": "r1", "payload": {"request_id":"r1", "title":"meet"}, "behavior": {"r1": ["ok"]}},
+  {"name": "retry-then-success", "request_id": "r2", "payload": {"request_id":"r2", "title":"retry"}, "behavior": {"r2": ["error","error","ok"]}},
+  {"name": "timeout-then-open-circuit", "request_id": "r3", "payload": {"request_id":"r3", "title":"timeout"}, "behavior": {"r3": ["timeout","timeout","timeout"]}},
+  {"name": "idempotency-duplicate", "request_id": "r4", "payload": {"request_id":"r4", "title":"dup"}, "behavior": {"r4": ["ok"]}},
+  {"name": "compensation-needed", "request_id": "r5", "payload": {"request_id":"r5", "title":"comp"}, "behavior": {"r5": ["error","error","error"]}}
+]
