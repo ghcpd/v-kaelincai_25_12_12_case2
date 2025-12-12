@@ -1,0 +1,9 @@
+{
+  "metrics": {
+    "requests": 2,
+    "retries": 0,
+    "notifier_failures": 2,
+    "idempotent_hits": 0
+  },
+  "outbox_after": 0
+}
