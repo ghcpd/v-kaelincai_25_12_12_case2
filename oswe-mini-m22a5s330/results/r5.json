@@ -1,0 +1,16 @@
+{
+  "name": "compensation-needed",
+  "request_id": "r5",
+  "result": {
+    "id": "1a367575-8f49-42af-aebd-8f7997e84fa7",
+    "status": "failed",
+    "payload": {
+      "request_id": "r5",
+      "title": "comp"
+    },
+    "retries": 4
+  },
+  "outbox": [],
+  "reconcile": [],
+  "logs": " attempt=3\n2025-12-12 14:04:21,779 WARNING r5 calendar-fail attempt=3 err=calendar error\n2025-12-12 14:04:21,819 INFO r5 compensated\n2025-12-12 14:04:21,825 INFO r4 calendar-call attempt=0\n2025-12-12 14:04:21,825 INFO r4 created\n2025-12-12 14:04:21,825 INFO r4 idempotent-hit\n2025-12-12 14:10:43,414 INFO r1 calendar-call attempt=0\n2025-12-12 14:10:43,414 INFO r1 created\n2025-12-12 14:10:43,427 INFO r2 calendar-call attempt=0\n2025-12-12 14:10:43,427 WARNING r2 calendar-fail attempt=0 err=calendar error\n2025-12-12 14:10:43,438 INFO r2 calendar-call attempt=1\n2025-12-12 14:10:43,438 WARNING r2 calendar-fail attempt=1 err=calendar error\n2025-12-12 14:10:43,459 INFO r2 calendar-call attempt=2\n2025-12-12 14:10:43,459 INFO r2 created\n2025-12-12 14:10:43,474 INFO r3 calendar-call attempt=0\n2025-12-12 14:10:44,575 WARNING r3 calendar-fail attempt=0 err=calendar timeout\n2025-12-12 14:10:44,585 INFO r3 calendar-call attempt=1\n2025-12-12 14:10:45,686 WARNING r3 calendar-fail attempt=1 err=calendar timeout\n2025-12-12 14:10:45,707 INFO r3 calendar-call attempt=2\n2025-12-12 14:10:46,807 WARNING r3 calendar-fail attempt=2 err=calendar timeout\n2025-12-12 14:10:46,838 INFO r3 calendar-call attempt=3\n2025-12-12 14:10:47,938 WARNING r3 calendar-fail attempt=3 err=calendar timeout\n2025-12-12 14:10:47,985 INFO r3 compensated\n2025-12-12 14:10:47,995 INFO r4 calendar-call attempt=0\n2025-12-12 14:10:47,995 INFO r4 created\n2025-12-12 14:10:48,011 INFO r5 calendar-call attempt=0\n2025-12-12 14:10:48,011 WARNING r5 calendar-fail attempt=0 err=calendar error\n2025-12-12 14:10:48,027 INFO r5 calendar-call attempt=1\n2025-12-12 14:10:48,027 WARNING r5 calendar-fail attempt=1 err=calendar error\n2025-12-12 14:10:48,047 INFO r5 calendar-call attempt=2\n2025-12-12 14:10:48,047 WARNING r5 calendar-fail attempt=2 err=calendar error\n2025-12-12 14:10:48,078 INFO r5 calendar-call attempt=3\n2025-12-12 14:10:48,078 WARNING r5 calendar-fail attempt=3 err=calendar error\n2025-12-12 14:10:48,119 INFO r5 compensated\n"
+}
